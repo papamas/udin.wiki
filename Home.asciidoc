@@ -1,3 +1,6 @@
 Welcome to the Sistem Informasi Ujian Dinas wiki!
 
+Sistem Informasi Ujian Dinas FULL Package (Siap Pakai) adalah perangkat lunak yang dapat dipergunakan untuk ujian dinas pegawai negeri sipil Tingkat I , Tingkat II , Ujian Penyesuaian Kenaikan Pangkat (S1) dan (S2)
+
+
 image::https://github.com/papamas/udin/blob/master/Screenshot/Dashboar%20Peserta%20Ujian.jpg[ujian]

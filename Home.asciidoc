@@ -1,1 +1,3 @@
 Welcome to the Sistem Informasi Ujian Dinas wiki!
+
+image::https://github.com/papamas/udin/blob/master/Screenshot/Dashboar%20Peserta%20Ujian.jpg[ujian]
